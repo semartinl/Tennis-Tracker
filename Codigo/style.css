@@ -1,0 +1,10 @@
+table.marcador{
+    width: 100%;
+    border-collapse: collapse;
+}
+.puntos{
+    text-align: center;
+    font-size: 1.5em;
+    font-weight: bold;
+    background-color: green;
+}
